@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Pixel Level System</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js"></script>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="box" id="loginBox">
+  <h2>LOGIN</h2>
+  <input id="loginName" placeholder="Name">
+  <input id="loginCode" placeholder="Code">
+  <button id="loginBtn">Einloggen</button>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="box hidden" id="adminBox">
+  <h2>ADMIN PANEL</h2>
+
+  <h3>Profil erstellen</h3>
+  <input id="newName" placeholder="Name">
+  <input id="newCode" placeholder="Code">
+  <button id="createUser">Erstellen</button>
+
+  <h3>Profil auswählen</h3>
+  <select id="userSelect"></select>
+
+  <h3>EXP geben</h3>
+  <input id="expAmount" placeholder="EXP">
+  <button id="giveExp">Geben</button>
+
+  <h3>Profil löschen</h3>
+  <button id="deleteProfile">Löschen</button>
+
+  <button id="logoutBtn">Abmelden</button>
+</div>
+
+<!-- PROFILBOX -->
+<div class="box hidden" id="profileBox">
+  <h2 id="profileName"></h2>
+  <p>Level: <span id="profileLevel"></span></p>
+  <p>EXP: <span id="profileExp"></span></p>
+
+  <h3>Bio</h3>
+  <textarea id="bioInput"></textarea>
+  <button id="saveBio">Bio speichern</button>
+
+  <h3>Badges</h3>
+  <div id="badgeList"></div>
+
+  <button id="logoutProfile">Abmelden</button>
+</div>
+
+<!-- Öffentliche Profile -->
+<div class="box">
+  <h2>Öffentliche Profile</h2>
+  <div id="publicProfiles"></div>
+</div>
+
+</body>
+</html>
